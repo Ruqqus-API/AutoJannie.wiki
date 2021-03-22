@@ -26,6 +26,7 @@ AutoMod rule **must** consist of **type** (also called a trigger - it's what act
 This sets the value of action for that rule to kick. A rule is made up by defining all of its checks and actions separately just like this. For example, here is a basic rule to kick any text submissions that have the word "disallowed" in their title.  
 
 ```
+type: text
 title: disallowed
 action: kick
 ```  
